@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f8f0e9;
+    color: #421719;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 28px 15px;
+    border-bottom: 1px solid #e8d8ce;
+}
+
+nav a {
+    text-decoration: none;
+    color: #997777;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #8c2028;
+}
+
+/* COMMON */
+
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.small-text {
+    color: #a66b68;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 75px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: #581b20;
+}
+
+h1 span {
+    color: #a52e36;
+    font-style: italic;
+}
+
+.description {
+    max-width: 460px;
+    margin: 25px auto;
+    color: #876d69;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.heart {
+    font-size: 75px;
+    color: #a72e38;
+    margin: 35px 0;
+    animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+.bottom-text {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #aa8580;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #801f28;
+    color: #fff8ef;
+    text-decoration: none;
+    padding: 15px 28px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    border: 1px solid #801f28;
+    transition: 0.3s;
+    margin: 8px;
+}
+
+.btn:hover {
+    background: #a63840;
+    transform: translateY(-3px);
+}
+
+.btn.secondary {
+    background: transparent;
+    color: #801f28;
+}
+
+.signature {
+    margin-top: 40px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #a77d78;
+    font-size: 15px;
+}
+
+/* HOME */
+
+.home {
+    padding-top: 105px;
+    padding-bottom: 110px;
+}
+
+/* MEMORIES */
+
+.memories {
+    max-width: 1050px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 55px 0 35px;
+}
+
+.photo {
+    background: #fffaf5;
+    padding: 12px 12px 20px;
+    box-shadow: 0 8px 25px rgba(65, 24, 24, 0.08);
+    transform: rotate(-2deg);
+    transition: 0.3s;
+}
+
+.photo:nth-child(2) {
+    transform: rotate(2deg);
+}
+
+.photo:nth-child(3) {
+    transform: rotate(-1deg);
+}
+
+.photo:hover {
+    transform: translateY(-8px) rotate(0deg);
+}
+
+.photo img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #74343a;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.memory-note {
+    color: #98746f;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    margin: 30px 0;
+}
+
+/* LETTER */
+
+.letter-page {
+    max-width: 750px;
+}
+
+.letter {
+    background: #fffaf4;
+    padding: 45px 50px;
+    margin: 45px auto;
+    text-align: left;
+    box-shadow: 0 10px 35px rgba(65, 24, 24, 0.07);
+    border-top: 3px solid #8c252e;
+}
+
+.letter p {
+    color: #705451;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 22px;
+}
+
+.letter-end {
+    text-align: right;
+    margin-top: 40px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #89605d;
+    line-height: 2;
+}
+
+.letter-end span {
+    color: #982d36;
+    font-size: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    nav {
+        gap: 20px;
+        padding: 22px 8px;
+    }
+
+    nav a {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    main {
+        padding: 65px 20px;
+    }
+
+    .home {
+        padding-top: 90px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        max-width: 330px;
+        margin: 40px auto;
+        gap: 30px;
+    }
+
+    .photo img {
+        height: 300px;
+    }
+
+    .letter {
+        padding: 30px 23px;
+    }
+
+    .letter p {
+        font-size: 13px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .buttons .btn {
+        width: 200px;
+    }
+}
